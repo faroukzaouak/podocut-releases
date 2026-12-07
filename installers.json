@@ -6,9 +6,9 @@
   "sha256": "6a036da142543250d4ed871744f0b3a1db5abaa66ab4f0a586435927f773f9a1"
  },
  "darwin-x64": {
-  "version": "1.3.5",
-  "url": "https://github.com/faroukzaouak/podocut-releases/releases/download/v1.3.5/PodoCut-1.3.5-mac-x64.dmg",
-  "size": 84483932,
-  "sha256": "442f87f5026a3dd7b0a5a35d046aaa62c3bc6a8fe3745dcb7ccabe8391c69dec"
+  "version": "1.4.0",
+  "url": "https://github.com/faroukzaouak/podocut-releases/releases/download/v1.4.0/PodoCut-1.4.0-mac-x64.dmg",
+  "size": 84490766,
+  "sha256": "dfcbba60d93151992ff33a5d7f289860c72a8375b51231d60373838f5b8c8bd7"
  }
 }
