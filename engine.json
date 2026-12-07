@@ -16,11 +16,11 @@
   ]
  },
  "darwin-x64": {
-  "version": "1.2.0",
-  "sha256": "51a22421cba9a68c9b1b2a084bc15ef86a17a41cb804ed36c08831c0055323ea",
-  "size": 60881624,
+  "version": "1.3.0",
+  "sha256": "647ce6fa887ad101c5508cdc7ab17c088e96d75082f9911efe97d80dd2079d62",
+  "size": 60881431,
   "urls": [
-   "https://github.com/faroukzaouak/podocut-releases/releases/download/engine-v1.2.0/podocut-engine-1.2.0-darwin-x64.zip"
+   "https://github.com/faroukzaouak/podocut-releases/releases/download/engine-v1.3.0/podocut-engine-1.3.0-darwin-x64.zip"
   ]
  }
 }
