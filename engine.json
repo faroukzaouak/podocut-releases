@@ -1,10 +1,10 @@
 {
  "win32-x64": {
-  "version": "1.2.0",
-  "sha256": "b03feabb6041fc931c0b6c97ea8216b48008336dc7678b12bc77ab098e106104",
-  "size": 116715558,
+  "version": "1.3.0",
+  "sha256": "b5b362ce5ddc8394e0bb4298fc85a7874c3032d35975da9383c1df4178e5e1f1",
+  "size": 117052073,
   "urls": [
-   "https://github.com/faroukzaouak/podocut-releases/releases/download/engine-v1.2.0/podocut-engine-1.2.0-win32-x64.zip"
+   "https://github.com/faroukzaouak/podocut-releases/releases/download/engine-v1.3.0/podocut-engine-1.3.0-win32-x64.zip"
   ]
  },
  "darwin-arm64": {
